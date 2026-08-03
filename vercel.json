@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "crons": [
+    { "path": "/api/cron/process-images", "schedule": "*/5 * * * *" },
+    { "path": "/api/cron/backups", "schedule": "0 2 * * *" }
+  ],
+  "functions": {
+    "src/app/api/cron/process-images/route.ts": { "maxDuration": 60 },
+    "src/app/api/cron/backups/route.ts": { "maxDuration": 300 },
+    "src/app/api/admin/bulk/download/route.ts": { "maxDuration": 300 }
+  }
+}

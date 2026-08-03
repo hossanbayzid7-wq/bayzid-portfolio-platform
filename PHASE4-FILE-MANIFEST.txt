@@ -1,0 +1,35 @@
+PHASE 4 — ENTERPRISE ASSET OPERATIONS
+
+Database
+- prisma/schema.prisma
+
+Core services
+- src/lib/admin/csv.ts
+- src/lib/admin/hashing.ts
+- src/lib/admin/jobs.ts
+- src/lib/admin/job-runner.ts
+- src/lib/storage/r2.ts
+
+Admin UI
+- src/components/admin/bulk-asset-library.tsx
+- src/components/admin/enterprise-operations.tsx
+- src/components/admin/resumable-upload-zone.tsx
+- src/components/admin/version-manager.tsx
+- src/app/admin/(protected)/operations/page.tsx
+- updated asset library, asset detail, upload, shell and global styles
+
+APIs
+- bulk operations and streaming ZIP export
+- CSV preview and imports
+- metadata templates
+- duplicate scans
+- background job list, process and retry
+- multipart start, part signing, resume status, completion and abort
+- asset version creation, listing and restoration
+- enhanced standard upload completion and duplicate prevention
+
+Operations
+- vercel.json scheduled processor
+- .env.example CRON_SECRET
+- docs/PHASE4-ENTERPRISE-OPERATIONS.md
+- docs/ROADMAP.md
